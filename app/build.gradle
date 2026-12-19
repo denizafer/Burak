@@ -23,6 +23,3 @@ android {
         debug { signingConfig signingConfigs.debug }
     }
 }
-dependencies {
-    implementation 'androidx.appcompat:appcompat:1.7.0'
-}
